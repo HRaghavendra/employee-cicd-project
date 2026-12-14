@@ -14,7 +14,7 @@ employees = [
 
 @app.get("/")
 def home():
-    return {"message": "Employee API v2 is running!"}
+    return {"message": "Employee API is running!"}
 
 
 @app.get("/health")
